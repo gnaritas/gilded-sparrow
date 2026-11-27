@@ -247,7 +247,7 @@ HOME = head(f"{SITE} — Walk-In Art Studio &amp; Premade Art Kits, {CITY} {STAT
     <h2>Open doors. Packed kits.</h2>
     <div class="offerlines">
       <div class="pi"><span class="pit">Walk-in art studio</span><span class="pim"><b>Kids &amp; adults</b><s>come as you are — it&rsquo;s a walk-in shop</s></span></div>
-      <div class="pi"><span class="pit">Premade art kits</span><span class="pim"><b>Make here or take home</b><s>the owner&rsquo;s own description of how it works</s></span></div>
+      <div class="pi"><span class="pit">Premade art kits</span><span class="pim"><b>Ready to paint</b><s>Craig says people can create from the kits in the studio — or take them home</s></span></div>
       <div class="pi"><span class="pit">The owner</span><span class="pim"><b>Elise Craig</b><s>retired art teacher — Comal ISD &amp; New Braunfels ISD</s></span></div>
       <div class="pi"><span class="pit">Opened</span><span class="pim"><b>November 14, 2026</b><s>behind The ARTitude Cottage, W San Antonio St</s></span></div>
       <div class="pi"><span class="pit">Hours &amp; prices</span><span class="pim"><b>At the easel</b><s>hours and shelf stock aren&rsquo;t published in print yet — <a href="{TEL}">call {PHONE}</a></s></span></div>
