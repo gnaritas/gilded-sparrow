@@ -156,7 +156,7 @@ details.faq p{padding:0 20px 18px;margin:0;font-size:15.5px;color:var(--ink-soft
 
 /* footer */
 footer.site{background:var(--ink);color:#EFE6D2;padding:56px 0 28px}
-.footgrid{display:grid;grid-template-columns:1.25fr .9fr .6fr;gap:40px}
+.footgrid{display:grid;grid-template-columns:1.35fr .65fr;gap:48px}
 .footline .fname{font-family:var(--serif);font-size:22px;color:var(--paper);margin:0 0 8px}
 .footline address{font-style:normal;font-size:14.5px;line-height:1.7;color:#C9BFA8}
 .callrow{margin:14px 0 0}

@@ -95,11 +95,9 @@ def FOOTER(noline=False):
     <li><a href="/visit">Visit &amp; directions</a></li>
     <li><a href="/contact">Contact</a></li>
     <li><a href="/privacy">Privacy</a></li>
-  </ul></nav>
-  <ul class="footlinks">
     <li><a href="{FB}" rel="noopener">Facebook</a></li>
-    <li><a href="https://www.google.com/maps/search/?api=1&amp;query={MAPQ}" rel="noopener">Directions</a></li>
-  </ul>
+    <li><a href="https://www.google.com/maps/search/?api=1&amp;query={MAPQ}" rel="noopener">Directions on Google Maps</a></li>
+  </ul></nav>
 </div>
 <p class="copyline">© {date.today().year} {SITE} · {ADDR1}, {CITYSTATEZIP} · {PHONE}</p>
 </div></footer>
