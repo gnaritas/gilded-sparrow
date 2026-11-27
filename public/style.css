@@ -58,6 +58,13 @@ footer.site .btn.gold:hover{background:#EFD083}
 /* gilded band */
 .gildband{height:8px;background:repeating-linear-gradient(90deg,var(--gold) 0 58px,var(--clay) 58px 88px,var(--teal) 88px 118px,var(--gold-deep) 118px 176px)}
 
+/* contrast + wrap fixes (vision sign-off pass 2026-11-27) */
+a[href^="tel:"]{white-space:nowrap}
+.featband .note{color:#EFE6D2;margin-top:26px;line-height:1.7}
+.featband .note a{color:var(--gold-bright);text-decoration:none;border-bottom:1px solid rgba(201,154,58,.55)}
+.pim s{color:#CFC4A9}
+.copyline{color:#C6BB9F}
+
 /* blocks */
 .block{padding:72px 0}
 .block.alt{background:var(--paper-deep)}
