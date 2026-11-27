@@ -63,6 +63,7 @@ a[href^="tel:"]{white-space:nowrap}
 .featband .note{color:#EFE6D2;margin-top:26px;line-height:1.7}
 .featband .note a{color:var(--gold-bright);text-decoration:none;border-bottom:1px solid rgba(201,154,58,.55)}
 .pim s{color:#CFC4A9}
+.pim s a{color:var(--gold-bright);text-decoration:none;border-bottom:1px solid rgba(201,154,58,.55)}
 .copyline{color:#C6BB9F}
 
 /* blocks */

@@ -250,9 +250,8 @@ HOME = head(f"{SITE} — Walk-In Art Studio &amp; Premade Art Kits, {CITY} {STAT
       <div class="pi"><span class="pit">Premade art kits</span><span class="pim"><b>Make here or take home</b><s>the owner&rsquo;s own description of how it works</s></span></div>
       <div class="pi"><span class="pit">The owner</span><span class="pim"><b>Elise Craig</b><s>retired art teacher — Comal ISD &amp; New Braunfels ISD</s></span></div>
       <div class="pi"><span class="pit">Opened</span><span class="pim"><b>November 14, 2026</b><s>behind The ARTitude Cottage, W San Antonio St</s></span></div>
-      <div class="pi"><span class="pit">Hours &amp; prices</span><span class="pim"><b>At the easel</b><s>not published in print yet — call {PHONE}</s></span></div>
+      <div class="pi"><span class="pit">Hours &amp; prices</span><span class="pim"><b>At the easel</b><s>hours and shelf stock aren&rsquo;t published in print yet — <a href="{TEL}">call {PHONE}</a></s></span></div>
     </div>
-    <p class="note">Hours, what&rsquo;s on the shelf and prices aren&rsquo;t published in print yet — <a href="{TEL}">call {PHONE}</a>.</p>
     <p class="note">More: <a href="/offerings">what we make</a> · <a href="/visit">visit &amp; directions</a> · <a href="/contact">say hello</a></p>
   </div>
 </section>
